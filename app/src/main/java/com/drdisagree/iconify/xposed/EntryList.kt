@@ -33,6 +33,7 @@ import com.drdisagree.iconify.xposed.modules.quicksettings.HeadsUpBlur
 import com.drdisagree.iconify.xposed.modules.quicksettings.OpQsHeader
 import com.drdisagree.iconify.xposed.modules.quicksettings.QSTransparency
 import com.drdisagree.iconify.xposed.modules.quicksettings.QuickSettings
+import com.drdisagree.iconify.xposed.modules.quicksettings.QQSBrightnessSlider
 import com.drdisagree.iconify.xposed.modules.quicksettings.headerclock.HeaderClock
 import com.drdisagree.iconify.xposed.modules.quicksettings.headerclock.HeaderClockA14
 import com.drdisagree.iconify.xposed.modules.quicksettings.themes.QSBlackThemeA13
