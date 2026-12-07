@@ -122,7 +122,8 @@ object EntryList {
         QSBlackThemeA14::class.java,
         QSLightThemeA14::class.java,
         HeaderClockA14::class.java,
-        OpQsHeader::class.java
+        OpQsHeader::class.java,
+        QQSBrightnessSlider::class.java
     )
 
     private val systemUiAndroid15ModPacks: List<Class<out ModPack>> = listOf(
