@@ -222,6 +222,19 @@
             android:title="@string/hide_status_icons_title"
             app:iconSpaceReserved="false" />
 
+        <com.drdisagree.iconify.ui.preferences.SwitchPreference
+            android:key="xposed_qqsbrightnessslider"
+            android:summary="Show brightness slider in Quick Quick Settings"
+            android:title="QQS brightness slider"
+            app:iconSpaceReserved="false" />
+
+        <com.drdisagree.iconify.ui.preferences.SwitchPreference
+            android:dependency="xposed_qqsbrightnessslider"
+            android:key="xposed_qqsbrightnesssliderbottom"
+            android:summary="Place brightness slider at the bottom instead of the top"
+            android:title="Brightness slider on bottom"
+            app:iconSpaceReserved="false" />
+
     </com.drdisagree.iconify.ui.preferences.PreferenceCategory>
 
     <com.drdisagree.iconify.ui.preferences.PreferenceCategory
