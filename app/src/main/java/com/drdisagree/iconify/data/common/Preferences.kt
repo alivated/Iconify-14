@@ -60,6 +60,8 @@ object Preferences {
     const val CHIP_STATUS_ICONS_RADIUS_BOTTOM_LEFT = "xposed_chipstatusiconsradiusbottomleft"
     const val VERTICAL_QSTILE_SWITCH = "xposed_verticalqstile"
     const val HIDE_QSLABEL_SWITCH = "xposed_hideqslabel"
+    const val QQS_BRIGHTNESS_SLIDER_SWITCH = "xposed_qqsbrightnessslider"
+    const val QQS_BRIGHTNESS_SLIDER_BOTTOM = "xposed_qqsbrightnesssliderbottom"
     const val VOLUME_PANEL_PERCENTAGE = "xposed_volumepanelpercentage"
     const val VOLUME_PANEL_SAFETY_WARNING = "xposed_volumepanelsafetywarning"
     const val VOLUME_PANEL_STYLE = "xposed_volumepanelstyle"
