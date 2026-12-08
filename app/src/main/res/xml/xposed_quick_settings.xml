@@ -199,6 +199,24 @@
         search:ignore="true">
 
         <com.drdisagree.iconify.ui.preferences.SwitchPreference
+            android:key="xposed_showqqsbrightness"
+            android:summary="@string/show_qqs_brightness_slider_desc"
+            android:title="@string/show_qqs_brightness_slider_title"
+            app:iconSpaceReserved="false" />
+
+        <com.drdisagree.iconify.ui.preferences.SwitchPreference
+            android:key="xposed_qsbrightnessbottom"
+            android:summary="@string/qs_brightness_slider_bottom_desc"
+            android:title="@string/qs_brightness_slider_bottom_title"
+            app:iconSpaceReserved="false" />
+
+        <com.drdisagree.iconify.ui.preferences.SwitchPreference
+            android:key="xposed_qqsbrightnessbottom"
+            android:summary="@string/qqs_brightness_slider_bottom_desc"
+            android:title="@string/qqs_brightness_slider_bottom_title"
+            app:iconSpaceReserved="false" />
+
+        <com.drdisagree.iconify.ui.preferences.SwitchPreference
             android:key="xposed_hideqssilenttext"
             android:summary="@string/hide_qs_silent_text_desc"
             android:title="@string/hide_qs_silent_text_title"

@@ -27,6 +27,7 @@ import com.drdisagree.iconify.xposed.modules.lockscreen.widgets.LockscreenWidget
 import com.drdisagree.iconify.xposed.modules.lockscreen.widgets.LockscreenWidgetsA15
 import com.drdisagree.iconify.xposed.modules.misc.Miscellaneous
 import com.drdisagree.iconify.xposed.modules.quicksettings.AppIconInNotification
+import com.drdisagree.iconify.xposed.modules.quicksettings.BrightnessSlider
 import com.drdisagree.iconify.xposed.modules.quicksettings.ColorizeNotificationView
 import com.drdisagree.iconify.xposed.modules.quicksettings.HeaderImage
 import com.drdisagree.iconify.xposed.modules.quicksettings.HeadsUpBlur
@@ -84,6 +85,7 @@ object EntryList {
         Miscellaneous::class.java,
         QSTransparency::class.java,
         QuickSettings::class.java,
+        BrightnessSlider::class.java,
         AppIconsInStatusbar::class.java,
         SwapWiFiCellular::class.java,
         SwapSignalNetworkType::class.java,

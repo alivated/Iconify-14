@@ -625,6 +625,12 @@
     <string name="media_player_artwork_blur_desc">Blur media player album art</string>
     <string name="media_player_artwork_blur_radius_title">Artwork Blur Intensity</string>
     <string name="section_title_qs_elements">QS Elements</string>
+    <string name="show_qqs_brightness_slider_title">Show Brightness Slider in QQS</string>
+    <string name="show_qqs_brightness_slider_desc">Show the brightness slider in the compact quick settings panel</string>
+    <string name="qs_brightness_slider_bottom_title">Move QS Brightness Slider to Bottom</string>
+    <string name="qs_brightness_slider_bottom_desc">Place the expanded quick settings brightness slider after the tiles</string>
+    <string name="qqs_brightness_slider_bottom_title">Move QQS Brightness Slider to Bottom</string>
+    <string name="qqs_brightness_slider_bottom_desc">Place the compact quick settings brightness slider after the tiles</string>
     <string name="hide_qs_on_lockscreen_title">Hide QS on Lockscreen</string>
     <string name="hide_qs_on_lockscreen_desc">Disable quick settings panel on secured lockscreen</string>
     <string name="hide_qs_on_lockscreen_a15_title">Disable QS on Lockscreen</string>
